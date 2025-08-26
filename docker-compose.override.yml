@@ -1,0 +1,13 @@
+services:
+  scheduler:
+    volumes:
+      - ./data:/usr/local/airflow/data:rw
+  api-server:
+    volumes:
+      - ./data:/usr/local/airflow/data:rw
+  dag-processor:
+    volumes:
+      - ./data:/usr/local/airflow/data:rw
+  triggerer:
+    volumes:
+      - ./data:/usr/local/airflow/data:rw

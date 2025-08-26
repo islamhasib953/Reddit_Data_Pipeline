@@ -1,0 +1,144 @@
+id,title,selftext,score,num_comments,author,created_utc,url,over_18,edited,spoiler,stickied
+1my2354,5 yoe data engineer but no warehousing experience,"Hey everyone,
+
+I have 4.5 years of experience building  data pipelines and infrastructure using Python, AWS, PostgreSQL, MongoDB, and Airflow. I do not have experience with snowflake or DBT. I see a lot of job postings asking for those, so I plan to create full fledged projects (clear use case, modular, good design, e2e testing, dev-uat-prod, CI/CD, etc) and put it on GitHub. In your guys experience in the last 2 years, is it likely to break into roles using snowflake/DBT with the above approach? Or if not how would you recommend?
+
+Appreciate it",28,11,Otherwise-Bonus-1752,2025-08-23 13:54:25,https://www.reddit.com/r/dataengineering/comments/1my2354/5_yoe_data_engineer_but_no_warehousing_experience/,False,False,False,False
+1mxl40s,Hands-on Coding Tutorial Repo: Implementing Data Contracts with Open Source Tools,"Hey everyone! A few months ago, I asked this subreddit for feedback on what you would look for in a hands-on coding tutorial on implementing data contracts (thank you to everyone who responded). I'm coming back with the full tutorial that anyone can access for free.
+
+A huge shoutout to O'Reilly for letting me make this full chapter and all related code public via this GitHub repo!
+
+This repo provides a full sandbox to show you how to implement data contracts end-to-end with only open-source tools.
+
+1. Run the entire dev environment in the browser via GitHub Codespaces (or Docker + VS Code for local).
+2. A live postgres database with real-world data sourced from an API that you can query.
+3. Implement your own data contract spec so you learn how they work.
+4. Implement changes via database migration files, detect those changes, and surface data contract violations via unit tests.
+5. Run CI/CD workflows via GitHub actions to test for data contract violations (using only metadata) and alert when a violation is detected via a comment on the pull request.
+
+This is the first draft and will go through additional edits as the publisher and technical reviewers provide feedback. BUT, I would greatly appreciate any feedback on this so I can improve it before the book goes out to print.
+
+\*Note: Set the ""brand affiliate"" tag since this is promoting my upcoming book.",19,0,on_the_mark_data,2025-08-22 22:54:45,https://github.com/data-contract-book/chapter-7-implementing-data-contracts/tree/main,False,False,False,False
+1mxzqt1,Built first data pipeline but i don't know if i did it right (BI analyst),"so i have built my first data pipeline with python (not sure if it's a pipeline or just an ETL) as a BI analyst since my company doesn't have a DE and i'm a data team of 1
+
+i'm sure my code isn't the best thing in the world since it's mostly markdowns & block by block but here's the logic below, **please feel free to roast it** as much as you can  
+  
+also some questions   
+  
+\-how do you quality audit your own pipelines if you don't have a tutor ? 
+
+\-what things should i look at and take care of ingeneral as a best practice?
+
+# i asked AI to summarize it so here it is 
+
+**Flow of execution:**
+
+1. **Imports & Configs:**
+   * Load necessary Python libraries.
+   * Read environment variable for MotherDuck token.
+   * Define file directories, target URLs, and date filters.
+   * Define helper functions (`parse_uk_datetime`, `apply_transformations`, `wait_and_click`, `export_and_confirm`).
+2. **Selenium automation:**
+   * Open Chrome, maximize window, log in to dashboard.
+   * Navigate through multiple customer interaction reports sections:
+      * (Approved / Rejected)
+      * (Verified / Escalated )
+      * (Customer data profiles and geo locations)
+   * Auto Enter date filters, auto click search/export buttons, and download Excel files.
+3. **Excel processing:**
+   * For each downloaded file, match it with a config.
+   * Apply data type transformations 
+   * Save transformed files to an output directory.
+4. **Parquet conversion:**
+   * Convert all transformed Excel files to Parquet for efficient storage and querying.
+5. **Load to MotherDuck:**
+   * Connect to the MotherDuck database using the token.
+   * Loop through all Parquet files and create/replace tables in the database.
+6. **SQL Table Aggregation & Power BI:**
+   * Aggregate or transform loaded tables into **Power BI-ready tables** via SQL queries in MotherDuck.
+   * build A to Z Data dashboard 
+7. **Automated Data Refresh via Power Automate:**
+   * automated reports sending via **Power Automate** & to trigger the refresh of the Power BI dataset automatically after new data is loaded.
+8. **Slack Bot Integration:**
+   * Send daily summaries of data refresh status and key outputs to Slack, ensuring the team is notified of updates.",18,6,NotABusinessAnalyst,2025-08-23 12:09:13,https://www.reddit.com/r/dataengineering/comments/1mxzqt1/built_first_data_pipeline_but_i_dont_know_if_i/,False,False,False,False
+1mxrtmu,How would you build a database from an API that has no order tracking status?,"I am building a database from a trusted API where it has data like
+
+>item name, revenue, quantity, transaction id, etc.
+
+Unfortunately the API source does not have any order status tracking. A slight issue is some reports need real time data and they will be run on 1st day of the month. How would you build your database from it if you want to have both the historical and current (new) data?
+
+**Sample:**
+
+Assume today is 9/1/25 and the data I need on my reports are:
+
+* Aug 2025
+* Sep 2024
+* Oct 2024
+
+
+
+Should you:
+
+* (A) do an ETL/ELT where the date argument is today and have a separate logic that keeps finding duplicates on a daily basis
+* (B) have a delay on the ETL/ELT orchestration where the API call will have 2-3 days delay as arguments before passing them to the db
+
+
+
+I feel like option B is the safer answer, where I will get the >!last\_month!< data via API call and then the >!last\_year!< data from the db I made and cleaned. Is this the standard industry?",10,4,Sad_Situation_4446,2025-08-23 04:20:05,https://www.reddit.com/r/dataengineering/comments/1mxrtmu/how_would_you_build_a_database_from_an_api_that/,False,False,False,False
+1mxwgeq,What tools are you forced to work with and which tools you want to use if possible?,As the title says. ,12,24,SetKaung,2025-08-23 08:59:38,https://www.reddit.com/r/dataengineering/comments/1mxwgeq/what_tools_are_you_forced_to_work_with_and_which/,False,False,False,False
+1mxhdi4,Is working as in a small business / startup with no experience really that bad regarding learning / advancement?,"I’ve been struggling to get a job recently and by weird coincidence found an opportunity at a *super* small business. I wasn’t even trying a job anymore; I was trying to do work for free to put it in my portfolio and it turned into an opportunity. I started brushing up against DE work and I started getting really interested and thought I wanted to transition into that, so I started learning, reading books & blogs, etc. The first thing people tell me is that working in a startup is terrible as a junior because you’re not working under seniors with experience and I realize this is true and try to make up for it by engaging in the community online. Admittedly I *like* my job because 1) I like what I’m doing, and I want to learn more so I can do more DE work, 2) I believe in the company (I know, I know) I think they are profitable and I really think this could grow, and 3) outside of technical stuff, I’m learning a lot about how business works, meeting with new people with way more experience from different places, 4 ) honestly I need money, and the money is *really* good considering my area, even when compared to other entry positions. I couldn’t afford dental care, meds, etc, and now I can so that is already lifting a mental load, and I have time to self-study. Thing is I don’t want to be bad at what I do, even if I’m still learning. Is this really such a horrible decision? I don’t have a senior to guide me really.",10,10,jogideonn,2025-08-22 20:23:35,https://www.reddit.com/r/dataengineering/comments/1mxhdi4/is_working_as_in_a_small_business_startup_with_no/,False,False,False,False
+1mxxx07,Built an AI Data Pipeline MVP that auto-generates PySpark code from natural language - how to add self-healing capabilities?,"What it does:
+
+Takes natural language tickets (""analyze sales by region"")
+Uses LangChain agents to parse requirements and generate PySpark code. Runs pipelines through Prefect for orchestration. Multi-agent system with data profiling, transformation, and analytics agents
+
+
+The question: How can I integrate self-healing mechanisms?
+
+Right now if a pipeline fails, it just logs the error. I want it to automatically:
+
+Detect common failure patterns
+Retry with modified parameters
+Auto-fix data quality issues
+Maybe even regenerate code if schema changes
+Has anyone implemented self-healing in Prefect workflows? 
+
+Thinking about:
+
+Any libraries, patterns, or architectures you'd recommend? Especially interested in how to make the AI agents ""learn"" from failures, any more ideas or feature I can integrate here
+",5,1,Dependent_Elk_6376,2025-08-23 10:29:10,https://www.reddit.com/r/dataengineering/comments/1mxxx07/built_an_ai_data_pipeline_mvp_that_autogenerates/,False,False,False,False
+1mxt5jo,Robinhood DW or tech stack?,"Anyone here working at Robinhood or just know what is their tech stack? I applied for an Analytics Engineer role, but did not see any data warehouse required expertise mentioned, just SQL, Python, PySpark, etc. 
+
+""Strong expertise in advanced SQL, Python scripting, and Apache Spark (PySpark, Spark SQL) for data processing and transformation.  
+Proficiency in building, maintaining, and optimizing ETL pipelines, using modern tools like Airflow or similar.""",4,6,Last_Coyote5573,2025-08-23 05:35:24,https://www.reddit.com/r/dataengineering/comments/1mxt5jo/robinhood_dw_or_tech_stack/,False,False,False,False
+1my12c3,Disaster recovery setup for end to end data pipeline,"Hello Experts,
+
+Planning to have the disaster recovery(DR) setup for our end to end data pipeline which consists of both realtime ingestion and batch ingestion and transformation mainly using Snowflake tech. This consists of techs like kafka, snowpipe streaming for real time ingestion and also snowpipe/copy jobs for batch processing of files from AWS S3 and then Streams, Tasks, snowflake Dynamic tables for tramsformation. The snowflake account have multiple databases and in that multiple schemas exists but we only want to have the DR configuration done for critical schemas/tables and not full database.
+
+Majority of the component hosted on the AWS cloud infrastructure. However, as mentioned this has also spanned across components which are lying outside the Snowflake like e.g kafka, Airflow scheduler etc. But also within snowflake we have warehouses , roles, stages which are in the same account but are not bound to a schema or database. And how these different components would be in synch during a DR exercise making sure no dataloss/corruption or if any failure/pause in the halfway in the data pipeline? I am going through the below document. Feels little lost when going through all of these. Wanted some guidance on , how we should proceed with this? Wants to understand, is there anything we should be cautious about and the approach we should take? Appreciate your guidance on this.
+
+[https://docs.snowflake.com/en/user-guide/account-replication-intro](https://docs.snowflake.com/en/user-guide/account-replication-intro)
+
+",3,0,ConsiderationLazy956,2025-08-23 13:10:22,https://www.reddit.com/r/dataengineering/comments/1my12c3/disaster_recovery_setup_for_end_to_end_data/,False,False,False,False
+1my6sex,Postgres Debezium Connecter Nulling Nested Arrays,"Currently going through the process of setting up cdc pipelines using Confluent. We are using the provided Postgres source connecter to send the avro formatted change logs to a topic. 
+
+Problem:
+There is a column that shows as type bigint[] in the source Postgres table. The values in the column are actually nested arrays. For example {{123, 987}, {455, 888}}. The Debezium connector is improperly handling these values and sending the record to the topic as {null, null}. As it expects just a 1D array of bigint.
+
+Has anyone else encountered the same issue and were you able to resolve it?
+
+Edit to add a stack overflow post that mentions the same problem:
+
+https://stackoverflow.com/questions/79374995/debezium-problem-with-array-bidimensional
+",2,2,SufficientTry3258,2025-08-23 17:00:59,https://www.reddit.com/r/dataengineering/comments/1my6sex/postgres_debezium_connecter_nulling_nested_arrays/,False,False,False,False
+1mxrhg8,Simplest custom script to replicate salesforce data to bigquery?,"I have setup fivetran free plan quickbooks connector to bigquery. I am wondering what is the simplest method to replicate salesforce data on my own to bigquery (incremental updates) without the use of fivetran, as it exceeds fivetrans free plan",1,2,tytds,2025-08-23 04:01:41,https://www.reddit.com/r/dataengineering/comments/1mxrhg8/simplest_custom_script_to_replicate_salesforce/,False,False,False,False
+1mxkjh0,DuckDB ... Merge Mismatched CSV Schemas. (also testing Polars),,1,1,averageflatlanders,2025-08-22 22:31:04,http://confessionsofadataguy.com/duckdb-merge-mismatched-csv-schemas-also-testing-polars/,False,False,False,False
+1mxsn3p,Need Help to decide,"Hi i have a offer from Deloitte USI and EY 
+The pay difference is not much both for AWS Data engineer 
+
+Points I have 
+Deloitte: Totally new environment no friends not sure if i will get a good project/team
+
+EY: New environment but i have few friends already working in the project they are hiring for so they will show me the ropes
+
+What should i move with any advice is appreciated ",0,8,Ace2498,2025-08-23 05:05:57,https://www.reddit.com/r/dataengineering/comments/1mxsn3p/need_help_to_decide/,False,False,False,False
