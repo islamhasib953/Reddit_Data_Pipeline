@@ -11,6 +11,16 @@ This project implements a robust end-to-end data pipeline to extract, transform,
 - [Prerequisites](#prerequisites)
 - [System Setup](#system-setup)
 
+---
+
+## Project Video 🎬
+
+Watch a detailed demonstration and explanation of the project's architecture and execution here:
+
+[**Project Demo Video (Google Drive)**](https://drive.google.com/file/d/1zzzSqyqlig2uS08wkdx0vq2Ct7ec8PTo/view?usp=sharing)
+
+---
+
 ## Overview
 
 The pipeline is designed to:
